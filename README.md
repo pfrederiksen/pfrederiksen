@@ -1,3 +1,5 @@
+![pfrederiksen](docs/images/header.png)
+
 # Hi, I'm Paul Frederiksen 👋
 
 **Global AWS Partner Technical Leader @ Splunk | AWS Community Builder | Cloud Security | Strategic Partnerships | Film Photographer**
